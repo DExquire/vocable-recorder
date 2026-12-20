@@ -1,0 +1,10 @@
+{
+  "_comment": "Stands in for a remote-config payload. Values here override the compiled defaults in Flags.kt after FeatureFlagProvider.refresh(); anything absent falls back to the default. Keeping it identical to the defaults is deliberate - it proves the fetch path without changing behaviour.",
+  "paywall_experiment_enabled": true,
+  "paywall_forced_variant": "",
+  "free_max_recording_seconds": 180,
+  "free_max_saved_recordings": 5,
+  "free_max_transcription_seconds": 60,
+  "free_transcript_export_enabled": false,
+  "upsell_after_limit_enabled": true
+}

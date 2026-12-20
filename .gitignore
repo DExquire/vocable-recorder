@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+captures/
+local.properties
+.kotlin/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.cxx/
+out/
+
+# Keystores and signing material - never commit these
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Play Billing / service-account credentials
+service-account*.json
+google-services.json
+play-publisher*.json
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+release/
+
+# NDK
+obj/
+
+# Logs and OS cruft
+*.log
+.DS_Store
+Thumbs.db
+
+# Test/report output
+app/build/reports/
+lint-results*.html
+lint-results*.xml

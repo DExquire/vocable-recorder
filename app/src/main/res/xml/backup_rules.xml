@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recordings and the install id stay on the device.
+     Backing up the install id would move a user into a different A/B bucket
+     on a new device, and backing up audio would blow the backup quota. -->
+<full-backup-content>
+    <exclude domain="file" path="recordings/" />
+    <exclude domain="file" path="datastore/" />
+</full-backup-content>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cloud backup excludes the audio (it would blow the backup quota) and the
+  DataStore file that holds the install id: restoring that id onto a second
+  device would move the user into whatever A/B bucket it hashes to there, and
+  silently split one person across both arms of the experiment.
+
+  Device transfer is left at the default, so a direct device-to-device move
+  takes the recordings with it.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="recordings/" />
+        <exclude domain="file" path="datastore/" />
+    </cloud-backup>
+</data-extraction-rules>

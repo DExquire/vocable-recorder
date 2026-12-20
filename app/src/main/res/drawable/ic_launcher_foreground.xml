@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Five rounded bars: the waveform mark. Drawn as round-capped strokes so the
+     geometry stays trivial and scales cleanly. Inside the 72dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M27,48 L27,60"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.75"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M40.5,40 L40.5,68"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,28 L54,80"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M67.5,43 L67.5,65"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M81,50 L81,58"
+        android:strokeWidth="9"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeAlpha="0.75"
+        android:strokeLineCap="round" />
+</vector>
